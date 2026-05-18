@@ -1,0 +1,61 @@
+order_id,impressions,clicks,revenue,order_status,brand,category,subcategory,franchise,platform,year,month
+A101,1200,120,15000,Delivered, Nike    , Shoes       , Running Shoes , Sports      ,amazon,2026,05
+A102,900,90,11000,Complete, Puma    , Clothing    , T-Shirts      , Fashion     ,amazon,2026,05
+A103,1500,170,22000,Success, Adidas  , Shoes       , Sneakers      , Sports      ,amazon,2026,05
+A104,800,60,9000,Cancelled, Levi's  , Clothing    , Jeans         , Fashion     ,amazon,2026,05
+A105,1300,140,18000,Delivered, Apple   , Electronics , Mobile        , Premium     ,amazon,2026,05
+A106,1700,210,26000,Delivered, Samsung , Electronics , TV            , Electronics ,amazon,2026,05
+A107,950,85,12000,Complete, Boat    , Electronics , Earbuds       , Audio       ,amazon,2026,05
+A108,2000,250,32000,Success, Nike    , Shoes       , Sneakers      , Sports      ,amazon,2026,05
+A109,1100,100,14000,Returned, Zara    , Clothing    , Jackets       , Fashion     ,amazon,2026,05
+A110,1450,160,21000,Delivered, HP      , Electronics , Laptop        , Computers   ,amazon,2026,05
+A111,1800,220,29000,Success, Dell    , Electronics , Laptop        , Computers   ,amazon,2026,05
+A112,750,55,8500,Cancelled, Puma    , Clothing    , Track Pants   , Fashion     ,amazon,2026,05
+A113,1600,180,24000,Delivered, Adidas  , Shoes       , Sports Shoes  , Sports      ,amazon,2026,05
+A114,980,88,12500,Complete, Boat    , Electronics , Speaker       , Audio       ,amazon,2026,05
+A115,2100,270,35000,Success, Apple   , Electronics , Tablet        , Premium     ,amazon,2026,05
+A116,1250,130,17500,Delivered, Levi's  , Clothing    , Shirts        , Fashion     ,amazon,2026,05
+A117,1350,145,19000,Complete, Nike    , Shoes       , Running Shoes , Sports      ,amazon,2026,05
+A118,1900,230,30000,Delivered, Samsung , Electronics , Refrigerator  , Electronics ,amazon,2026,05
+A119,850,70,9500,Returned, Zara    , Clothing    , Hoodies       , Fashion     ,amazon,2026,05
+A120,2200,290,38000,Success, Dell    , Electronics , Monitor       , Computers   ,amazon,2026,05
+F201,1000,100,14000,Complete, Realme  , Electronics , Mobile          , Budget      ,flipkart,2026,05
+F202,1100,120,16000,Delivered, Nike    , Shoes       , Casual Shoes    , Sports      ,flipkart,2026,05
+F203,700,50,8000,Returned, HP      , Electronics , Printer         , Computers   ,flipkart,2026,05
+F204,1600,180,25000,Success, Puma    , Clothing    , Hoodies         , Fashion     ,flipkart,2026,05
+F205,900,80,12000,Complete, Samsung , Electronics , Washing Machine , Electronics ,flipkart,2026,05
+F206,1750,220,31000,Delivered, Adidas  , Shoes       , Sneakers        , Sports      ,flipkart,2026,05
+F207,950,75,10500,Cancelled, Boat    , Electronics , Headphones      , Audio       ,flipkart,2026,05
+F208,1450,160,23000,Success, Levi's  , Clothing    , Shirts          , Fashion     ,flipkart,2026,05
+F209,1200,110,17000,Delivered, Apple   , Electronics , iPad            , Premium     ,flipkart,2026,05
+F210,850,65,9800,Returned, Zara    , Clothing    , Dresses         , Fashion     ,flipkart,2026,05
+F211,1850,240,34000,Success, Dell    , Electronics , Mouse           , Computers   ,flipkart,2026,05
+F212,980,90,13000,Complete, Nike    , Shoes       , Running Shoes   , Sports      ,flipkart,2026,05
+F213,1500,175,24500,Delivered, Puma    , Clothing    , Jackets         , Fashion     ,flipkart,2026,05
+F214,1020,95,14500,Cancelled, Samsung , Electronics , AC              , Electronics ,flipkart,2026,05
+F215,2100,300,40000,Success, Boat    , Electronics , Smartwatch      , Audio       ,flipkart,2026,05
+F216,1300,140,19000,Complete, Adidas  , Shoes       , Football Shoes  , Sports      ,flipkart,2026,05
+F217,1700,200,28500,Delivered, Realme  , Electronics , Mobile          , Budget      ,flipkart,2026,05
+F218,920,85,11800,Returned, Levi's  , Clothing    , Jeans           , Fashion     ,flipkart,2026,05
+F219,1950,260,36000,Success, Apple   , Electronics , MacBook         , Premium     ,flipkart,2026,05
+F220,1150,105,15500,Delivered, Zara    , Clothing    , T-Shirts        , Fashion     ,flipkart,2026,05
+M301,1300,150,20000,Success, H&M    , Clothing , T-Shirts       , Fashion   ,myntra,2026,05
+M302,1000,90,13000,Delivered, Nike   , Shoes    , Sneakers       , Sports    ,myntra,2026,05
+M303,850,70,10000,Cancelled, Zara   , Clothing , Jeans          , Fashion   ,myntra,2026,05
+M304,1700,210,28000,Complete, Adidas , Shoes    , Sports Shoes   , Sports    ,myntra,2026,05
+M305,950,85,12500,Delivered, Puma   , Clothing , Hoodies        , Fashion   ,myntra,2026,05
+M306,1900,240,33000,Success, Levi's , Clothing , Shirts         , Fashion   ,myntra,2026,05
+M307,1050,95,14500,Returned, Nike   , Shoes    , Running Shoes  , Sports    ,myntra,2026,05
+M308,1550,180,26000,Delivered, H&M    , Clothing , Jackets        , Fashion   ,myntra,2026,05
+M309,1200,115,17500,Complete, Zara   , Clothing , Dresses        , Fashion   ,myntra,2026,05
+M310,800,60,9200,Cancelled, Adidas , Shoes    , Sneakers       , Sports    ,myntra,2026,05
+M311,2050,280,39000,Success, Puma   , Clothing , Track Pants    , Fashion   ,myntra,2026,05
+M312,980,88,12800,Delivered, Nike   , Shoes    , Casual Shoes   , Sports    ,myntra,2026,05
+M313,1650,200,29500,Complete, Levi's , Clothing , Jeans          , Fashion   ,myntra,2026,05
+M314,1100,100,15000,Returned, H&M    , Clothing , Hoodies        , Fashion   ,myntra,2026,05
+M315,2200,320,42000,Success, Adidas , Shoes    , Football Shoes , Sports    ,myntra,2026,05
+M316,1400,155,21500,Delivered, Zara   , Clothing , Tops           , Fashion   ,myntra,2026,05
+M317,1750,210,30500,Complete, Nike   , Shoes    , Sports Shoes   , Sports    ,myntra,2026,05
+M318,900,78,11200,Cancelled, Puma   , Clothing , Jackets        , Fashion   ,myntra,2026,05
+M319,2000,260,37000,Success, H&M    , Clothing , Trousers       , Fashion   ,myntra,2026,05
+M320,1250,120,18500,Delivered, Levi's , Clothing , Shirts         , Fashion   ,myntra,2026,05
