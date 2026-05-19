@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # E-commerce Sales Analytics Dashboard
 
 ## Project Overview
@@ -99,3 +100,5 @@ ORDER BY total_revenue DESC;
 
 ## Author
 Shaikh Abdul Nabi
+=======
+
